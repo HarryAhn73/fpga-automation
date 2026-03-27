@@ -1,0 +1,847 @@
+[
+  {
+    "build_id": 1,
+    "timestamp": "2026-03-23T22:53:40.301424",
+    "timing": {
+      "wns": 0.383,
+      "tns": 0.0,
+      "whs": 0.076,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 6770.0,
+        "available": 63400,
+        "pct": 10.68
+      },
+      "ff": {
+        "used": 15488.0,
+        "available": 126800,
+        "pct": 12.21
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.373,
+      "dynamic": 0.276,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 19625,
+      "routable": 19625
+    },
+    "log": {
+      "infos": 134,
+      "warnings": 1,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Sat Mar 21 02:18:18 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 1455,
+      "mtime": "2026-03-21T02:18:18.198857"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 2,
+    "timestamp": "2026-03-23T23:10:13.611876",
+    "timing": {
+      "wns": 0.327,
+      "tns": 0.0,
+      "whs": 0.087,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 6766.0,
+        "available": 63400,
+        "pct": 10.67
+      },
+      "ff": {
+        "used": 15488.0,
+        "available": 126800,
+        "pct": 12.21
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.375,
+      "dynamic": 0.277,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 19609,
+      "routable": 19609
+    },
+    "log": {
+      "infos": 23,
+      "warnings": 1,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Mon Mar 23 23:05:00 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 1442,
+      "mtime": "2026-03-23T23:09:25.427502"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    },
+    "test": {
+      "verdict": "FAIL",
+      "arp_reply": 0,
+      "icmp_reply": 0,
+      "arp_request": 3,
+      "icmp_request": 0,
+      "total_frames": 3,
+      "malformed": 0,
+      "fpga_tx": 0,
+      "ping_sent": 0,
+      "ping_recv": 0,
+      "ping_lost": 0,
+      "report_file": "report_20260323_231542.md"
+    }
+  },
+  {
+    "build_id": 3,
+    "timestamp": "2026-03-23T23:30:34.157821",
+    "timing": {
+      "wns": 0.203,
+      "tns": 0.0,
+      "whs": 0.072,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 6764.0,
+        "available": 63400,
+        "pct": 10.67
+      },
+      "ff": {
+        "used": 15488.0,
+        "available": 126800,
+        "pct": 12.21
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.377,
+      "dynamic": 0.279,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 19604,
+      "routable": 19604
+    },
+    "log": {
+      "infos": 133,
+      "warnings": 1,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Mon Mar 23 23:29:42 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 1644,
+      "mtime": "2026-03-23T23:29:42.129120"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 4,
+    "timestamp": "2026-03-23T23:49:42.992724",
+    "timing": {
+      "wns": 0.31,
+      "tns": 0.0,
+      "whs": 0.064,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 6765.0,
+        "available": 63400,
+        "pct": 10.67
+      },
+      "ff": {
+        "used": 15488.0,
+        "available": 126800,
+        "pct": 12.21
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.374,
+      "dynamic": 0.276,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 19604,
+      "routable": 19604
+    },
+    "log": {
+      "infos": 134,
+      "warnings": 1,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Mon Mar 23 23:48:20 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 1438,
+      "mtime": "2026-03-23T23:48:20.117723"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 5,
+    "timestamp": "2026-03-23T23:59:29.726103",
+    "timing": {
+      "wns": 0.327,
+      "tns": 0.0,
+      "whs": 0.087,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 6766.0,
+        "available": 63400,
+        "pct": 10.67
+      },
+      "ff": {
+        "used": 15488.0,
+        "available": 126800,
+        "pct": 12.21
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.375,
+      "dynamic": 0.277,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 19609,
+      "routable": 19609
+    },
+    "log": {
+      "infos": 133,
+      "warnings": 1,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Mon Mar 23 23:58:01 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 1442,
+      "mtime": "2026-03-23T23:58:01.289714"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 6,
+    "timestamp": "2026-03-24T00:12:30.106736",
+    "timing": {
+      "wns": 1.066,
+      "tns": 0.0,
+      "whs": 0.101,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 726.0,
+        "available": 63400,
+        "pct": 1.15
+      },
+      "ff": {
+        "used": 912.0,
+        "available": 126800,
+        "pct": 0.72
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.353,
+      "dynamic": 0.256,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 1470,
+      "routable": 1470
+    },
+    "log": {
+      "infos": 134,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 00:10:56 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 529,
+      "mtime": "2026-03-24T00:10:56.119325"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 7,
+    "timestamp": "2026-03-24T01:09:06.084028",
+    "timing": {
+      "wns": 0.113,
+      "tns": 0.0,
+      "whs": 0.034,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 13422.0,
+        "available": 63400,
+        "pct": 21.17
+      },
+      "ff": {
+        "used": 32047.0,
+        "available": 126800,
+        "pct": 25.27
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.423,
+      "dynamic": 0.325,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 39868,
+      "routable": 39868
+    },
+    "log": {
+      "infos": 133,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 01:08:17 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 2604,
+      "mtime": "2026-03-24T01:08:16.740363"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 8,
+    "timestamp": "2026-03-24T01:24:29.658951",
+    "timing": {
+      "wns": 0.088,
+      "tns": 0.0,
+      "whs": 0.094,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 13444.0,
+        "available": 63400,
+        "pct": 21.21
+      },
+      "ff": {
+        "used": 32098.0,
+        "available": 126800,
+        "pct": 25.31
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.426,
+      "dynamic": 0.328,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 40536,
+      "routable": 40536
+    },
+    "log": {
+      "infos": 134,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 01:23:33 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 2621,
+      "mtime": "2026-03-24T01:23:33.145355"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 9,
+    "timestamp": "2026-03-24T21:00:48.534438",
+    "timing": {
+      "wns": 0.19,
+      "tns": 0.0,
+      "whs": 0.067,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 13114.0,
+        "available": 63400,
+        "pct": 20.68
+      },
+      "ff": {
+        "used": 32067.0,
+        "available": 126800,
+        "pct": 25.29
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.424,
+      "dynamic": 0.326,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 39881,
+      "routable": 39881
+    },
+    "log": {
+      "infos": 23,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 20:57:17 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 2528,
+      "mtime": "2026-03-24T21:00:27.005554"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    }
+  },
+  {
+    "build_id": 10,
+    "timestamp": "2026-03-24T21:03:19.953978",
+    "timing": {
+      "wns": 0.19,
+      "tns": 0.0,
+      "whs": 0.067,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 13114.0,
+        "available": 63400,
+        "pct": 20.68
+      },
+      "ff": {
+        "used": 32067.0,
+        "available": 126800,
+        "pct": 25.29
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.424,
+      "dynamic": 0.326,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 39881,
+      "routable": 39881
+    },
+    "log": {
+      "infos": 23,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 20:57:17 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 2528,
+      "mtime": "2026-03-24T21:00:27.005554"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    },
+    "test": {
+      "verdict": "FAIL",
+      "arp_reply": 0,
+      "icmp_reply": 0,
+      "arp_request": 3,
+      "icmp_request": 0,
+      "total_frames": 3,
+      "malformed": 0,
+      "fpga_tx": 0,
+      "ping_sent": 0,
+      "ping_recv": 0,
+      "ping_lost": 0,
+      "report_file": "report_20260324_210228.md"
+    }
+  },
+  {
+    "build_id": 11,
+    "timestamp": "2026-03-24T22:38:53.511688",
+    "timing": {
+      "wns": 0.17,
+      "tns": 0.0,
+      "whs": 0.069,
+      "ths": 0.0,
+      "wpws": 0.264,
+      "tpws": 0.0,
+      "constraints_met": true
+    },
+    "utilization": {
+      "lut": {
+        "used": 13375.0,
+        "available": 63400,
+        "pct": 21.1
+      },
+      "ff": {
+        "used": 32072.0,
+        "available": 126800,
+        "pct": 25.29
+      },
+      "bram": {
+        "used": 0.5,
+        "available": 135,
+        "pct": 0.37
+      },
+      "dsp": {
+        "used": 0.0,
+        "available": 240,
+        "pct": 0.0
+      }
+    },
+    "drc": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 1,
+      "checks": 1
+    },
+    "power": {
+      "total": 0.424,
+      "dynamic": 0.327,
+      "static": 0.098
+    },
+    "route": {
+      "routing_errors": 0,
+      "fully_routed": 40704,
+      "routable": 40704
+    },
+    "log": {
+      "infos": 23,
+      "warnings": 0,
+      "critical_warnings": 0,
+      "errors": 0,
+      "build_time": null,
+      "vivado_exit": "Tue Mar 24 22:30:17 2026",
+      "bitstream_success": true
+    },
+    "bitstream": {
+      "exists": true,
+      "size_kb": 2663,
+      "mtime": "2026-03-24T22:33:12.973456"
+    },
+    "verdict": {
+      "timing": "PASS",
+      "drc": "PASS",
+      "route": "PASS",
+      "log": "PASS",
+      "bitstream": "OK",
+      "overall": "PASS"
+    },
+    "test": {
+      "verdict": "FAIL",
+      "arp_reply": 0,
+      "icmp_reply": 0,
+      "arp_request": 3,
+      "icmp_request": 0,
+      "total_frames": 3,
+      "malformed": 0,
+      "fpga_tx": 0,
+      "ping_sent": 0,
+      "ping_recv": 0,
+      "ping_lost": 0,
+      "report_file": "report_20260324_223401.md"
+    }
+  }
+]

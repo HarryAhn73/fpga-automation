@@ -1,0 +1,25 @@
+# Vivado 생성 파일
+vivado_proj/
+*.wdb
+*.jou
+*.log
+*.pb
+*.backup.*
+xsim.dir/
+
+# 빌드 출력
+output/
+*.bit
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# 환경 변수
+.env
+.env.local
